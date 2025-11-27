@@ -1,0 +1,5 @@
+/home/pavlo/miniconda3/bin/conda run -n tf-wsl --no-capture-output python /mnt/c/Studies/7_semester/!Лабы/Нейронки/labs/MKR/augmenter.py
+Знайдено 30 зображень для аугментації.
+Аугментацію завершено.
+
+Process finished with exit code 0

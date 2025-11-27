@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['logo']
+
+roboflow:
+  workspace: kpi-v32zb
+  project: mkr-wlmoc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/kpi-v32zb/mkr-wlmoc/dataset/1
